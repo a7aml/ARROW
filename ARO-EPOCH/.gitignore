@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+
+# Node
+node_modules/
+
+# Local environment
+.env
+
+# Runtime bot data
+bot.db
+*.db
+*.sqlite
+*.sqlite3
+whatsapp.json
+bot_config.json
+user_names.json
+
+# WhatsApp auth/session state
+whatsapp-service/auth_info/
+whatsapp-service/wa-auth/
+wa-auth/
+
+# Logs and temporary downloads
+*.log
+*.part
+*.ytdl

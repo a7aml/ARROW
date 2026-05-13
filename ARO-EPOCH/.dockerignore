@@ -1,0 +1,19 @@
+# Only bot-service/ and whatsapp-service/ are needed for the Railway build
+
+frontend/
+backend/
+app.py
+api.py
+pill_widget.py
+api-Aro.py
+*.bat
+*.md
+.venv*/
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.env
+node_modules/
+whatsapp-service/auth_info/
+whatsapp-service/node_modules/

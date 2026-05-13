@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Aro – Course Auto-Switch",
+  "version": "1.0.0",
+  "description": "Automatically switches your active Aro course based on the page you are browsing.",
+
+  "permissions": ["tabs", "activeTab", "storage", "scripting", "cookies"],
+  "host_permissions": [
+    "http://127.0.0.1:8000/*",
+    "*://*/*"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Aro"
+  },
+
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac":     "Command+Shift+Y"
+      },
+      "description": "Open Aro popup"
+    }
+  }
+}

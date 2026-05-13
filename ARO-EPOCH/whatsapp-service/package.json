@@ -1,0 +1,16 @@
+{
+  "name": "aro-whatsapp-service",
+  "version": "1.0.0",
+  "description": "Aro WhatsApp bridge using Baileys",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "express": "^4.18.2",
+    "pino": "^8.21.0",
+    "qrcode": "^1.5.3"
+  }
+}
